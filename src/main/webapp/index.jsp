@@ -1,8 +1,8 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>NexusShop — Modern E‑Commerce</title>
 
     <!-- Fonts & Icons -->
@@ -1125,5 +1125,4 @@
                 padding: 16px 16px 10px;
             }
             .product-card .body h5 {
-                font-size: 14px;
-           
+                font-size
